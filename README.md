@@ -124,7 +124,7 @@ graph TD
 ### 1. Clone & Setup
 
 ```bash
-git clone https://github.com/yourusername/SceneCraft-Agent.git
+git clone https://github.com/Airspikej/SceneCraft-Agent.git
 cd SceneCraft-Agent
 
 # Create conda environment (recommended)
