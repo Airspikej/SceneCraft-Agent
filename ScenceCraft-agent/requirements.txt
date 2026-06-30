@@ -1,0 +1,20 @@
+# SceneCraft-Agent Dependencies
+# Install: pip install -r requirements.txt
+
+# LLM & Agent
+openai>=1.0
+python-dotenv>=1.0
+langgraph>=1.2
+langchain-core>=1.4
+
+# Tool dependencies (already provided by TripoSR environment)
+torch>=2.0
+numpy>=1.25
+Pillow>=10.0
+rembg>=2.0
+trimesh>=3.0
+imageio>=2.30
+imageio-ffmpeg>=0.5
+
+# Blender (must be installed separately)
+# ComfyUI (must be installed separately)
