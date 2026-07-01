@@ -162,7 +162,7 @@ hf_hub_download('runwayml/stable-diffusion-v1-5',
 "
 ```
 
-### 4. Run!
+### 4. run
 
 ```bash
 # Terminal 1: Start ComfyUI
